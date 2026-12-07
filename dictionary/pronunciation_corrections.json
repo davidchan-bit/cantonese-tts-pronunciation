@@ -90,17 +90,6 @@
       "created": "2026-12-06T19:56:10.903819+08:00"
     },
     {
-      "word": "嫵媚",
-      "correct": "武味",
-      "reading": "mou5 mei6",
-      "wrong_reading": "嫵讀成 mou4（Batch 2 v2 確認）／馬尾（重測）",
-      "context": "形容女性嬌媚",
-      "example": "佢個樣真係武味動人，令人心動。",
-      "status": "pending",
-      "confirmed": false,
-      "created": "2026-12-06T21:00:42.111670+08:00"
-    },
-    {
       "word": "業務",
       "correct": "葉務",
       "reading": "jip6 mou6",
