@@ -1,0 +1,142 @@
+{
+  "prefix": "loopA_orig",
+  "note": "PASS = 無字面差異（未檢出大錯），唔代表聲調啱；FLAG = 轉寫同預期唔同，候選錯字，須 David 親耳確認先入規則。",
+  "results": [
+    {
+      "id": "q01",
+      "target": "銀行",
+      "text": "銀行話下晝三點先開門。",
+      "transcription": "连孔话下昼三点先开门。",
+      "status": "FLAG",
+      "diff_spans": [
+        [
+          "银行",
+          "连孔"
+        ]
+      ]
+    },
+    {
+      "id": "q02",
+      "target": "音樂",
+      "text": "呢首歌嘅音樂版權搞唔清楚。",
+      "transcription": "呢首歌嘅音乐版权搞唔清楚。",
+      "status": "PASS",
+      "diff_spans": []
+    },
+    {
+      "id": "q03",
+      "target": "行街",
+      "text": "我行街行到腳都攰。",
+      "transcription": "我行街行到脚都攰。",
+      "status": "PASS",
+      "diff_spans": []
+    },
+    {
+      "id": "q04",
+      "target": "差唔多",
+      "text": "呢批貨差唔多夠數，唔使再入。",
+      "transcription": "呢批货差唔多够数唔使再入。",
+      "status": "PASS",
+      "diff_spans": []
+    },
+    {
+      "id": "q05",
+      "target": "處理",
+      "text": "呢單投訴要認真處理。",
+      "transcription": "呢单投诉要认真处理。",
+      "status": "PASS",
+      "diff_spans": []
+    },
+    {
+      "id": "q06",
+      "target": "聽日",
+      "text": "聽日朝早九點開會。",
+      "transcription": "听日朝早九点开会。",
+      "status": "PASS",
+      "diff_spans": []
+    },
+    {
+      "id": "q07",
+      "target": "屋企",
+      "text": "我返屋企先，有咩事再搵我。",
+      "transcription": "我返屋企先有咩事再稳我。",
+      "status": "FLAG",
+      "diff_spans": [
+        [
+          "揾",
+          "稳"
+        ]
+      ]
+    },
+    {
+      "id": "q08",
+      "target": "重要",
+      "text": "呢件事好重要，你要跟緊。",
+      "transcription": "呢件事好重要，你要跟紧。",
+      "status": "PASS",
+      "diff_spans": []
+    },
+    {
+      "id": "q09",
+      "target": "行業",
+      "text": "佢間公司做銀行業務，唔係行業龍頭。",
+      "transcription": "去间公司做银行义务唔系行业龙头。",
+      "status": "FLAG",
+      "diff_spans": [
+        [
+          "佢",
+          "去"
+        ],
+        [
+          "业",
+          "义"
+        ]
+      ]
+    },
+    {
+      "id": "q10",
+      "target": "長",
+      "text": "條路好長，行到天黑都未到。",
+      "transcription": "条路好长行到天黑都未到。",
+      "status": "PASS",
+      "diff_spans": []
+    },
+    {
+      "id": "q11",
+      "target": "更新",
+      "text": "個系統今晚更新，唔好斷電。",
+      "transcription": "个系统今晚更新唔好断电。",
+      "status": "PASS",
+      "diff_spans": []
+    },
+    {
+      "id": "q12",
+      "target": "重複",
+      "text": "唔好重複提交同一張表。",
+      "transcription": "唔好重复提交同一张表。",
+      "status": "PASS",
+      "diff_spans": []
+    },
+    {
+      "id": "bonus",
+      "target": "iPhone/5,999/5GB",
+      "text": "新版 iPhone 賣 5,999 蚊，更新要 5GB。",
+      "transcription": "新版 iphone 卖五真九百组十九蚊更新要五只 b。",
+      "status": "FLAG",
+      "diff_spans": [
+        [
+          "P",
+          "p"
+        ],
+        [
+          "5999",
+          "五真九百组十九"
+        ],
+        [
+          "5GB",
+          "五只b"
+        ]
+      ]
+    }
+  ]
+}

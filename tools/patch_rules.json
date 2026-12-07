@@ -1,0 +1,41 @@
+{
+  "version": "2026.12.06",
+  "note": "只收『已用 canto-hk-g2p 驗證替代寫法讀音正確』嘅規則。新增規則請用 add 子命令，驗證唔過會拒絕寫入。",
+  "rules": [
+    {
+      "word": "銀行",
+      "jyutping": "ngan4 hong4",
+      "replace": {"行": "航"},
+      "status": "active",
+      "reason": "行 主讀 hang4；銀行 應讀 hong4"
+    },
+    {
+      "word": "差唔多",
+      "jyutping": "caa1 m4 do1",
+      "replace": {"差": "叉"},
+      "status": "active",
+      "reason": "差 主讀 caai1；差唔多 應讀 caa1"
+    },
+    {
+      "word": "音樂",
+      "jyutping": "jam1 ngok6",
+      "replace": {"樂": "嶽"},
+      "status": "opt_in",
+      "reason": "樂 主讀 lok6；音樂 應讀 ngok6。嶽字較罕，模型可能讀錯字形"
+    },
+    {
+      "word": "處理",
+      "jyutping": "cyu5 lei5",
+      "replace": {"處": "儲"},
+      "status": "opt_in",
+      "reason": "處 主讀 cyu3；處理 應讀 cyu5。儲理 字形怪，只建議純出聲用"
+    }
+  ],
+  "mark_only": [
+    {"word": "行街", "jyutping": "haang4 gaai1", "reason": "行 應讀 haang4，但無常用同音字"},
+    {"word": "屋企", "jyutping": "uk1 kei2", "reason": "企 應讀 kei2，無常用同音字"},
+    {"word": "呢首", "jyutping": "ni1 sau2", "reason": "呢 應讀 ni1，無常用同音字"},
+    {"word": "呢個", "jyutping": "ni1 go3", "reason": "呢 應讀 ni1，無常用同音字"},
+    {"word": "聽日", "jyutping": "ting1 jat6", "reason": "聽 應讀 ting1；G2P 已讀對，暫不需改"}
+  ]
+}

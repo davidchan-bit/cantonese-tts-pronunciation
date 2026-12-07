@@ -1,0 +1,15 @@
+ASR 閉環報告 loopA_orig: 13 句，FLAG 4，PASS 9
+  q01 [銀行] FLAG diff=[('银行', '连孔')]
+  q02 [音樂] PASS 
+  q03 [行街] PASS 
+  q04 [差唔多] PASS 
+  q05 [處理] PASS 
+  q06 [聽日] PASS 
+  q07 [屋企] FLAG diff=[('揾', '稳')]
+  q08 [重要] PASS 
+  q09 [行業] FLAG diff=[('佢', '去'), ('业', '义')]
+  q10 [長] PASS 
+  q11 [更新] PASS 
+  q12 [重複] PASS 
+  bonus [iPhone/5,999/5GB] FLAG diff=[('P', 'p'), ('5999', '五真九百组十九'), ('5GB', '五只b')]
+限制：ASR 分唔到聲調；PASS 唔等於讀音啱，聲調錯須 David 親耳判。

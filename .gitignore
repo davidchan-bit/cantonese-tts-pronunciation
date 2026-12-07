@@ -1,0 +1,15 @@
+# Ignore audio, PDFs, credentials, and local test outputs.
+*.mp3
+*.wav
+*.ogg
+*.flac
+*.m4a
+*.pdf
+*.key
+*.pem
+.env
+*.env
+*token*
+*secret*
+__pycache__/
+*.pyc

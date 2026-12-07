@@ -1,0 +1,148 @@
+{
+  "version": 2,
+  "entries": [
+    {
+      "word": "客戶",
+      "correct": "喀戶",
+      "reading": "haak3 fu6",
+      "wrong_reading": "讀成 kek6（劇戶）",
+      "context": "客戶（顧客）",
+      "example": "仲要同喀戶check下個schedule",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-06T17:03:04+08:00"
+    },
+    {
+      "word": "暈",
+      "correct": "魂",
+      "reading": "wan4",
+      "wrong_reading": "讀成玩／系",
+      "context": "頭暈（頭都暈）",
+      "example": "真係忙到頭都魂",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-06T17:03:04+08:00"
+    },
+    {
+      "word": "糾纏",
+      "correct": "九前",
+      "reading": "gau2 cin4",
+      "wrong_reading": "糾讀錯；纏亦讀錯（應讀 cin4，同前同音）",
+      "context": "糾纏（糾結、纏住）",
+      "example": "佢哋九前咗成粒鐘都未傾掂",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-06T19:46:16.390581+08:00"
+    },
+    {
+      "word": "嶄新",
+      "correct": "湛新",
+      "reading": "zaam3 san1",
+      "wrong_reading": "讀成畫／張；斬（zaam2）亦唔啱，David 話應同湛（zaam3）同音",
+      "context": "嶄新（全新）",
+      "example": "呢部係湛新嘅設計",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-06T19:46:16.390581+08:00"
+    },
+    {
+      "word": "渣滓",
+      "correct": "渣子",
+      "reading": "zaa1 zi2",
+      "wrong_reading": "讀成渣渣（兩輪皆錯）",
+      "context": "渣滓（殘渣）",
+      "example": "啲渣子要清理乾淨",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-06T19:46:16.390581+08:00"
+    },
+    {
+      "word": "蕪",
+      "correct": "無",
+      "reading": "mou4",
+      "wrong_reading": "讀成倉／用（兩輪皆錯）",
+      "context": "去蕪存菁",
+      "example": "去無存菁，先係重點",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-06T19:46:16.390581+08:00"
+    },
+    {
+      "word": "剛愎",
+      "correct": "缸愎",
+      "reading": "gong1 bik1",
+      "wrong_reading": "讀成光愎（兩輪皆錯）；岡/崗代入亦讀錯，缸先啱",
+      "context": "剛愎自用",
+      "example": "唔好缸愎自用",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-06T19:46:16.390581+08:00"
+    },
+    {
+      "word": "纏",
+      "correct": "前",
+      "reading": "cin4",
+      "wrong_reading": "讀錯（應讀 cin4，同前同音）",
+      "context": "糾纏、纏繞、纏綿",
+      "example": "佢哋九前咗成粒鐘",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-06T19:56:10.903819+08:00"
+    },
+    {
+      "word": "嫵媚",
+      "correct": "武味",
+      "reading": "mou5 mei6",
+      "wrong_reading": "嫵讀成 mou4（Batch 2 v2 確認）／馬尾（重測）",
+      "context": "形容女性嬌媚",
+      "example": "佢個樣真係武味動人，令人心動。",
+      "status": "pending",
+      "confirmed": false,
+      "created": "2026-12-06T21:00:42.111670+08:00"
+    },
+    {
+      "word": "業務",
+      "correct": "葉務",
+      "reading": "jip6 mou6",
+      "wrong_reading": "ji6 mou6（入聲 -p 尾音丟失，聽落似義務）",
+      "context": "銀行業務",
+      "example": "佢間公司做銀行業務，唔係行業龍頭。",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-06"
+    },
+    {
+      "word": "銀行",
+      "correct": "銀航",
+      "reading": "ngan4 hong4",
+      "wrong_reading": "seed 42 下讀錯（ASR 聽做「連孔」；seed 1/123 讀啱，屬隨機抽樣問題）",
+      "context": "銀行話下晝三點先開門；銀行業務",
+      "example": "銀行話下晝三點先開門。",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-06"
+    },
+    {
+      "word": "音樂",
+      "correct": "陰樂",
+      "reading": "jam1 ngok6",
+      "wrong_reading": "音字讀錯（聲調，David 親耳，2026-12-06）",
+      "context": "音樂版權",
+      "example": "呢首歌嘅音樂版權搞唔清楚。",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-06"
+    },
+    {
+      "word": "斷電",
+      "correct": "段殿",
+      "reading": "dyun6 din6",
+      "wrong_reading": "段殿替代亦讀錯（David 親耳，redo 652）",
+      "context": "唔好斷電",
+      "example": "個系統今晚更新，唔好斷電。",
+      "status": "pending",
+      "confirmed": false,
+      "created": "2026-12-06"
+    }
+  ]
+}
