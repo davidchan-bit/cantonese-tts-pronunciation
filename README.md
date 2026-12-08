@@ -12,6 +12,14 @@ text layer: before synthesis, known misread words are replaced with
 homophones the engine reads correctly. Display text and subtitles always keep
 the original words; only the text sent to TTS is substituted.
 
+## 粵語介紹
+
+呢個項目係為咗修正 Qwen3-TTS 讀錯香港粵語發音而設嘅。
+
+Qwen3-TTS 冇粵拼輸入，佢靠自己內置嘅 G2P 模型去決定每個字點讀——但係呢個模型有唔少粵語字讀錯（錯聲調、錯讀音、吞咗韻尾）。我哋嘅做法係喺合成之前，將已知讀錯嘅字換成 Qwen 讀得啱嘅同音字。顯示文字同字幕永遠保留原文，淨係送去 TTS 嗰段文字先至做替換。
+
+字典入面每條規則都要經過真人耳測先至生效，ASR 只係初步篩選，唔可以自動啟用。最終評分永遠係人耳，唔係機器。
+
 ## What is in here
 
 | Path | What it is |
