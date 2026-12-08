@@ -1,34 +1,28 @@
-# Qwen3-TTS Cantonese Pronunciation Correction
+# Cantonese TTS Pronunciation Correction
 
 ## 粵語介紹
 
-呢個項目係為咗修正 Qwen3-TTS 讀錯香港粵語發音而設嘅。
+呢個項目係為咗修正 TTS 引擎讀錯香港粵語發音而設嘅，唔限於某一把聲。
 
-Qwen3-TTS 冇粵拼輸入，佢靠自己內置嘅 G2P 模型去決定每個字點讀——但係呢個模型有唔少粵語字讀錯（錯聲調、錯讀音、吞咗韻尾）。我哋嘅做法係喺合成之前，將已知讀錯嘅字換成 Qwen 讀得啱嘅同音字。顯示文字同字幕永遠保留原文，淨係送去 TTS 嗰段文字先至做替換。
+大部分 TTS 引擎都冇粵拼輸入，佢哋靠自己內置嘅 G2P 模型去決定每個字點讀——但係呢啲模型有唔少粵語字讀錯（錯聲調、錯讀音、吞咗韻尾）。我哋嘅做法係喺合成之前，將已知讀錯嘅字換成引擎讀得啱嘅同音字。顯示文字同字幕永遠保留原文，淨係送去 TTS 嗰段文字先至做替換。
 
-字典入面每條規則都要經過真人耳測先至生效，ASR 只係初步篩選，唔可以自動啟用。最終評分永遠係人耳，唔係機器。
+呢套嘢分兩層：正確讀音同測試方法係通用嘅，換邊把聲都用得；替換規則就每把聲獨立做，因為每把聲讀錯嘅字唔同。字典入面每條規則都要經過真人耳測先至生效，ASR 只係初步篩選，唔可以自動啟用。最終評分永遠係人耳，唔係機器。
 
 ## 普通话介绍
 
-本项目用于修正 Qwen3-TTS 读错香港粤语发音的问题。
+本项目用于修正 TTS 引擎读错香港粤语发音的问题，不限于某一款引擎。
 
-Qwen3-TTS 没有粤拼输入，它依靠内置的 G2P 模型来决定每个字的读音——但这个模型有不少粤语字读错（错声调、错读音、吞韵尾）。我们的做法是在合成之前，把已知读错的字换成 Qwen 能读对的同音字。显示文字和字幕永远保留原文，只有送去 TTS 的那段文字才做替换。
+大多数 TTS 引擎没有粤拼输入，它们依靠内置的 G2P 模型来决定每个字的读音——但这些模型有不少粤语字读错（错声调、错读音、吞韵尾）。我们的做法是在合成之前，把已知读错的字换成引擎能读对的同音字。显示文字和字幕永远保留原文，只有送去 TTS 的那段文字才做替换。
 
-字典里的每条规则都要经过真人耳测才能生效，ASR 只是初步筛选，不能自动启用。最终评分永远是人耳，不是机器。
+这套方法分两层：正确读音和测试方法是通用的，换哪个引擎都适用；替换规则则每个引擎独立制定，因为每个引擎读错的字不同。字典里的每条规则都要经过真人耳测才能生效，ASR 只是初步筛选，不能自动启用。最终评分永远是人耳，不是机器。
 
 ## English introduction
 
-A pronunciation-correction dictionary, verification tooling, and test set for
-Hong Kong Cantonese speech synthesis with
-[Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS).
+A pronunciation-correction dictionary, verification tooling, and test set for Hong Kong Cantonese speech synthesis with text-to-speech engines. The approach is engine-agnostic: it was developed and validated against [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS), but the methodology and the correct-pronunciation knowledge apply to any TTS engine.
 
-Qwen3-TTS has no Jyutping/phoneme input channel, so it decides the reading of
-each character with its own internal grapheme-to-phoneme (G2P) model — and that
-model gets a noticeable number of Cantonese words wrong (wrong tone, wrong
-reading, dropped final consonants). This project corrects those errors at the
-text layer: before synthesis, known misread words are replaced with
-homophones the engine reads correctly. Display text and subtitles always keep
-the original words; only the text sent to TTS is substituted.
+Most TTS engines have no Jyutping/phoneme input channel, so they decide the reading of each character with their own internal grapheme-to-phoneme (G2P) model — and those models get a noticeable number of Cantonese words wrong (wrong tone, wrong reading, dropped final consonants). This project corrects those errors at the text layer: before synthesis, known misread words are replaced with homophones the engine reads correctly. Display text and subtitles always keep the original words; only the text sent to TTS is substituted.
+
+The system has two layers: the correct readings and the test methodology are shared across engines, while the replacement rules are per-engine, because each engine misreads different words. Every dictionary rule takes effect only after a human ear test; ASR is a first-pass filter only and must never auto-activate a rule.
 
 ## What is in here
 
@@ -52,7 +46,7 @@ the original words; only the text sent to TTS is substituted.
 ## Key lessons (from `docs/lessons.md`)
 
 - **G2P pass ≠ TTS pass.** A candidate that is an exact homophone by
-  ToJyutping can still be misread by Qwen3-TTS, because the engine has its
+  ToJyutping can still be misread by the target TTS engine, because the engine has its
   own internal G2P. G2P only screens candidates; the final arbiters are a
   live TTS test and a human ear.
 - **ASR cannot judge tones.** SenseVoice returns characters without tone
