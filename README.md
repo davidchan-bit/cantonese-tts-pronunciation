@@ -1,17 +1,5 @@
 # Qwen3-TTS Cantonese Pronunciation Correction
 
-A pronunciation-correction dictionary, verification tooling, and test set for
-Hong Kong Cantonese speech synthesis with
-[Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS).
-
-Qwen3-TTS has no Jyutping/phoneme input channel, so it decides the reading of
-each character with its own internal grapheme-to-phoneme (G2P) model — and that
-model gets a noticeable number of Cantonese words wrong (wrong tone, wrong
-reading, dropped final consonants). This project corrects those errors at the
-text layer: before synthesis, known misread words are replaced with
-homophones the engine reads correctly. Display text and subtitles always keep
-the original words; only the text sent to TTS is substituted.
-
 ## 粵語介紹
 
 呢個項目係為咗修正 Qwen3-TTS 讀錯香港粵語發音而設嘅。
@@ -27,6 +15,20 @@ Qwen3-TTS 冇粵拼輸入，佢靠自己內置嘅 G2P 模型去決定每個字�
 Qwen3-TTS 没有粤拼输入，它依靠内置的 G2P 模型来决定每个字的读音——但这个模型有不少粤语字读错（错声调、错读音、吞韵尾）。我们的做法是在合成之前，把已知读错的字换成 Qwen 能读对的同音字。显示文字和字幕永远保留原文，只有送去 TTS 的那段文字才做替换。
 
 字典里的每条规则都要经过真人耳测才能生效，ASR 只是初步筛选，不能自动启用。最终评分永远是人耳，不是机器。
+
+## English introduction
+
+A pronunciation-correction dictionary, verification tooling, and test set for
+Hong Kong Cantonese speech synthesis with
+[Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS).
+
+Qwen3-TTS has no Jyutping/phoneme input channel, so it decides the reading of
+each character with its own internal grapheme-to-phoneme (G2P) model — and that
+model gets a noticeable number of Cantonese words wrong (wrong tone, wrong
+reading, dropped final consonants). This project corrects those errors at the
+text layer: before synthesis, known misread words are replaced with
+homophones the engine reads correctly. Display text and subtitles always keep
+the original words; only the text sent to TTS is substituted.
 
 ## What is in here
 
