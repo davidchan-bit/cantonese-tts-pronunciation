@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "entries": [
     {
       "word": "客戶",
@@ -132,6 +132,237 @@
       "status": "pending",
       "confirmed": false,
       "created": "2026-12-06"
+    },
+    {
+      "word": "燶",
+      "correct": "窿",
+      "reading": "lung1",
+      "wrong_reading": "讀成 lung4（龍）",
+      "context": "煮燶",
+      "example": "唔好煮窿",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T07:52:54+08:00"
+    },
+    {
+      "word": "嫵媚",
+      "correct": "迷人",
+      "reading": "mai4 jan4",
+      "wrong_reading": "讀成 maa4 mei6（麻味）；武媚似無眉，改同義迷人",
+      "context": "嫵媚（嬌媚動人）",
+      "example": "成個人睇落好迷人",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T07:52:54+08:00"
+    },
+    {
+      "word": "事",
+      "correct": "是",
+      "reading": "si6",
+      "wrong_reading": "讀成 si4（時）",
+      "context": "急事",
+      "example": "急是急辦",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T07:52:54+08:00"
+    },
+    {
+      "word": "麻",
+      "correct": "嫲",
+      "reading": "maa4",
+      "wrong_reading": "讀成 maa5（馬）",
+      "context": "芝麻",
+      "example": "芝嫲開門",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T07:52:54+08:00"
+    },
+    {
+      "word": "夠",
+      "correct": "救",
+      "reading": "gau3",
+      "wrong_reading": "讀成 gau2（九）",
+      "context": "夠鐘",
+      "example": "救鐘啦",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T07:52:54+08:00"
+    },
+    {
+      "word": "漏",
+      "correct": "陋",
+      "reading": "lau6",
+      "wrong_reading": "讀成 lou1（撈）",
+      "context": "漏水",
+      "example": "水喉陋水",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T07:52:54+08:00"
+    },
+    {
+      "word": "課室",
+      "correct": "貨失",
+      "reading": "fo3 sat1",
+      "wrong_reading": "讀成 fo2 sak1（火塞）",
+      "context": "課室",
+      "example": "火車，貨失，和尚",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T07:52:54+08:00"
+    },
+    {
+      "word": "噃",
+      "correct": "播",
+      "reading": "bo3",
+      "wrong_reading": "讀成 bou3（報）",
+      "context": "句尾助詞噃",
+      "example": "佢話唔去播",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T07:52:54+08:00"
+    },
+    {
+      "word": "仁勳",
+      "correct": "人芬",
+      "reading": "jan4 fan1",
+      "wrong_reading": "讀成 jan3 hoeng3（印向）",
+      "context": "黃仁勳",
+      "example": "黃人芬係 NVIDIA 嘅創辦人",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T07:52:54+08:00"
+    },
+    {
+      "word": "攝氏",
+      "correct": "涉是",
+      "reading": "sip3 si6",
+      "wrong_reading": "讀成 sei3 si4（四時）",
+      "context": "攝氏溫度",
+      "example": "涉是十八度",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T07:52:54+08:00"
+    },
+    {
+      "word": "會加",
+      "correct": "匯加",
+      "reading": "wui6 gaa1",
+      "wrong_reading": "讀成 wui4 gaa1（回家）",
+      "context": "會加開班次",
+      "example": "匯加開班次",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T07:52:54+08:00"
+    },
+    {
+      "word": "唞",
+      "correct": "唞 ",
+      "reading": "tau2",
+      "wrong_reading": "讀成 tau4（頭）",
+      "context": "唞下（休息）——加空格修正",
+      "example": "停低唞 下",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T07:52:54+08:00"
+    },
+    {
+      "word": "大件",
+      "correct": "大 件",
+      "reading": "daai6 gin6",
+      "wrong_reading": "讀成 dai6 gin6（第件）",
+      "context": "大件事——加空格修正",
+      "example": "咁大 件事",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T07:52:54+08:00"
+    },
+    {
+      "word": "出門",
+      "correct": "出 門",
+      "reading": "ceot1 mun4",
+      "wrong_reading": "門讀錯音（們 mun4 本地亦唔得，改加空格）",
+      "context": "出門",
+      "example": "帶定件外套出 門",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T08:43:52+08:00"
+    },
+    {
+      "word": "高興",
+      "correct": "高慶",
+      "reading": "gou1 hing1",
+      "wrong_reading": "原文興讀成發 faat3；兄 hing1 聲調唔啱",
+      "context": "高興",
+      "example": "佢今日好高慶",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T09:06:29+08:00"
+    },
+    {
+      "word": "高高興興",
+      "correct": "高高慶慶",
+      "reading": "gou1 gou1 hing1 hing1",
+      "wrong_reading": "興讀成發 faat3",
+      "context": "高高興興",
+      "example": "佢高高慶慶咁返屋企",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T09:06:52+08:00"
+    },
+    {
+      "word": "文件",
+      "correct": "文囝",
+      "reading": "man4 gin6",
+      "wrong_reading": "原文件讀錯；健／鍵 gin6 唔得；空格拆散令文錯",
+      "context": "文件",
+      "example": "呢份文囝好重要",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T10:46:02+08:00"
+    },
+    {
+      "word": "咁大",
+      "correct": "禁大",
+      "reading": "gam3 daai6",
+      "wrong_reading": "原咁 gam3 讀出嚟唔啱；gam2/gam1/gam6 全部唔啱；gam4 無同音字（扲讀錯成東）",
+      "context": "咁大件事",
+      "example": "禁大件事",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T13:42:24+08:00"
+    },
+    {
+      "word": "咁多",
+      "correct": "禁多",
+      "reading": "gam3 do1",
+      "wrong_reading": "原咁 gam3 讀出嚟唔啱；同咁大一樣，Qwen 演繹唔啱",
+      "context": "咁多嘢",
+      "example": "你買禁多嘢，食得晒咩？",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T13:42:41+08:00"
+    },
+    {
+      "word": "咁少",
+      "correct": "禁少",
+      "reading": "gam3 siu2",
+      "wrong_reading": "原咁 gam3 讀出嚟唔啱；同咁大一樣，Qwen 演繹唔啱",
+      "context": "咁少嘢",
+      "example": "點解得禁少嘢？",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T13:42:41+08:00"
+    },
+    {
+      "word": "咁麻煩",
+      "correct": "禁麻煩",
+      "reading": "gam3 maa4 faan4",
+      "wrong_reading": "原咁 gam3 讀出嚟唔啱；同咁大一樣，Qwen 演繹唔啱",
+      "context": "咁麻煩",
+      "example": "做咩禁麻煩？",
+      "status": "active",
+      "confirmed": true,
+      "created": "2026-12-08T13:42:41+08:00"
     }
   ]
 }

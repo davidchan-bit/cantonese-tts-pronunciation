@@ -16,7 +16,7 @@ the original words; only the text sent to TTS is substituted.
 
 | Path | What it is |
 |---|---|
-| `dictionary/pronunciation_corrections.json` | The correction dictionary (v2 format). 13 entries: 11 active, 2 pending. |
+| `dictionary/pronunciation_corrections.json` | The correction dictionary (v4 format). 33 entries: 32 active, 1 pending. |
 | `dictionary/schema.md` | Dictionary format and workflow (pending → active). |
 | `dictionary/confirmed-entries.md` | Confirmed entries with evidence. |
 | `dictionary/candidate-entries.md` | Untested candidates. |
